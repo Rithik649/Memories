@@ -1,0 +1,6 @@
+{
+  "name": "Keepsake",
+  "description": "Personal Memory Vault with Liquid Glass design, persistent Room database, multimedia attachments, interactive calendar, biometric and PIN security, and local backup and restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

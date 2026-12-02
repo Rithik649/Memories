@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Keepsake</string>
+    <string name="app_tagline">Personal Memory Vault</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_memories">Memories</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="home_add_memory">New Memory</string>
+    <string name="home_total_memories">Total Memories</string>
+    <string name="home_favourite_memories">Favourites</string>
+    <string name="home_media_items">Media Files</string>
+    <string name="home_section_favourites">Favourite Keepsakes</string>
+    <string name="home_section_recent">Recently Added</string>
+    <string name="home_empty_title">Your vault awaits</string>
+    <string name="home_empty_subtitle">Preserve moments with photos, videos, voice notes, and stories—stored privately on your device.</string>
+    <string name="home_capture_first">Capture First Memory</string>
+
+    <!-- Memories -->
+    <string name="memories_search_placeholder">Search titles, stories, categories…</string>
+    <string name="memories_filter_all">All</string>
+    <string name="memories_filter_favourites">Favourites</string>
+    <string name="memories_empty_search">No matching memories found</string>
+    <string name="memories_empty_vault">No memories saved yet</string>
+
+    <!-- Editor -->
+    <string name="editor_new_title">New Memory</string>
+    <string name="editor_edit_title">Edit Memory</string>
+    <string name="editor_title_label">Memory Title</string>
+    <string name="editor_title_hint">Give this moment a name…</string>
+    <string name="editor_description_label">Story &amp; Reflections</string>
+    <string name="editor_description_hint">Write what happened, how it felt, and every detail worth remembering…</string>
+    <string name="editor_date_label">Memory Date</string>
+    <string name="editor_category_label">Category</string>
+    <string name="editor_attachments_label">Media &amp; Attachments</string>
+    <string name="editor_attach_photo">Photo</string>
+    <string name="editor_attach_video">Video</string>
+    <string name="editor_attach_audio">Audio File</string>
+    <string name="editor_record_audio">Record Voice</string>
+    <string name="editor_stop_recording">Stop Recording</string>
+    <string name="editor_save">Save Memory</string>
+    <string name="editor_error_empty_title">Please enter a title for your memory.</string>
+
+    <!-- Calendar -->
+    <string name="calendar_today">Today</string>
+    <string name="calendar_no_memories_day">No memories recorded on this date</string>
+    <string name="calendar_add_for_date">Add Memory for This Date</string>
+
+    <!-- Details -->
+    <string name="detail_edit">Edit</string>
+    <string name="detail_delete">Delete</string>
+    <string name="detail_share">Share</string>
+    <string name="detail_delete_confirm_title">Delete Memory?</string>
+    <string name="detail_delete_confirm_message">This memory and its saved local attachments will be permanently removed from your vault.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm_delete">Delete</string>
+    <string name="action_back">Back</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_amoled">AMOLED Black</string>
+    <string name="settings_theme_frosted">Frosted Glass Light</string>
+    <string name="settings_section_security">Vault Security</string>
+    <string name="settings_pin_lock">App PIN Lock</string>
+    <string name="settings_change_pin">Change Vault PIN</string>
+    <string name="settings_biometric_lock">Biometric / Device Unlock</string>
+    <string name="settings_lock_on_background">Auto-Lock on Background</string>
+    <string name="settings_screenshot_protection">Screenshot Protection</string>
+    <string name="settings_section_backup">Backup &amp; Restore</string>
+    <string name="settings_create_backup">Create Full Vault Backup (.zip)</string>
+    <string name="settings_restore_backup">Restore Vault Backup (.zip)</string>
+    <string name="settings_section_export">Export &amp; Import Data</string>
+    <string name="settings_export_json">Export Memories (.json)</string>
+    <string name="settings_import_json">Import Memories (.json)</string>
+    <string name="settings_section_about">About Keepsake</string>
+    <string name="settings_privacy_pledge">100% On-Device · No Cloud Tracking · No Location Logging</string>
+
+    <!-- Security / Lock -->
+    <string name="lock_title">Keepsake Vault Locked</string>
+    <string name="lock_subtitle">Enter your 4-digit PIN to unlock your memories</string>
+    <string name="lock_wrong_pin">Incorrect PIN. Try again.</string>
+    <string name="lock_use_biometric">Unlock with Biometrics</string>
+</resources>
